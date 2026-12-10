@@ -72,7 +72,6 @@ const GALLERY = [
   { src: "images/activities/study-new-zealand-s.jpg", full: "images/activities/study-new-zealand.jpg", w: 720, h: 900, caption: "Study in New Zealand", group: "Study Abroad" },
   { src: "images/activities/want-to-study-japan-s.jpg", full: "images/activities/want-to-study-japan.jpg", w: 720, h: 900, caption: "Want to study in Japan? Requirements", group: "Study Abroad" },
   { src: "images/activities/study-in-abroad-s.jpg", full: "images/activities/study-in-abroad.jpg", w: 900, h: 900, caption: "Study abroad: UK, Japan, Korea and Europe", group: "Study Abroad" },
-  { src: "images/activities/bradford-scholarship-s.jpg", full: "images/activities/bradford-scholarship.jpg", w: 600, h: 900, caption: "University of Bradford pathway scholarship", group: "Study Abroad" },
   { src: "images/activities/bharna-khulyo-s.jpg", full: "images/activities/bharna-khulyo.jpg", w: 600, h: 900, caption: "Admission open in Butwal and Janakinagar", group: "Admissions" },
   { src: "images/activities/job-oriented-courses-s.jpg", full: "images/activities/job-oriented-courses.jpg", w: 636, h: 900, caption: "Job oriented courses", group: "Classes" },
   { src: "images/activities/computer-class-s.jpg", full: "images/activities/computer-class.jpg", w: 900, h: 600, caption: "Computer and language classes", group: "Classes" },
