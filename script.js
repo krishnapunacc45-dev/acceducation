@@ -56,7 +56,6 @@ const GALLERY = [
   { src: "images/activities/japanese-morning-class-s.jpg", full: "images/activities/japanese-morning-class.jpg", w: 600, h: 900, caption: "Japanese new class from 9 AM", group: "Classes" },
   { video: "videos/acc-reel-japan-visa.mp4", src: "images/activities/acc-reel-japan-visa-poster.jpg", w: 720, h: 1280, caption: "ACC Education reel: Japan student visa", group: "Videos" },
   { video: "videos/acc-reel-myth-fact.mp4", src: "images/activities/acc-reel-myth-fact-poster.jpg", w: 720, h: 1280, caption: "ACC Education reel: myth vs fact", group: "Videos" },
-  { src: "images/activities/admission-open-s.jpg", full: "images/activities/admission-open.jpg", w: 899, h: 762, caption: "Admission open: computer, language, IELTS, PTE and +2 classes", group: "Admissions" },
   { src: "images/activities/our-services-s.jpg", full: "images/activities/our-services.jpg", w: 720, h: 900, caption: "Our study abroad services", group: "Study Abroad" },
   { src: "images/activities/upcoming-intake-s.jpg", full: "images/activities/upcoming-intake.jpg", w: 720, h: 900, caption: "Upcoming intakes: UK, Japan, Canada, Malta and New Zealand", group: "Study Abroad" },
   { src: "images/activities/free-counselling-s.jpg", full: "images/activities/free-counselling.jpg", w: 720, h: 900, caption: "Free study abroad counselling", group: "Study Abroad" },
@@ -67,8 +66,6 @@ const GALLERY = [
   { src: "images/activities/study-new-zealand-s.jpg", full: "images/activities/study-new-zealand.jpg", w: 720, h: 900, caption: "Study in New Zealand", group: "Study Abroad" },
   { src: "images/activities/want-to-study-japan-s.jpg", full: "images/activities/want-to-study-japan.jpg", w: 720, h: 900, caption: "Want to study in Japan? Requirements", group: "Study Abroad" },
   { src: "images/activities/study-in-abroad-s.jpg", full: "images/activities/study-in-abroad.jpg", w: 900, h: 900, caption: "Study abroad: UK, Japan, Korea and Europe", group: "Study Abroad" },
-  { src: "images/activities/bharna-khulyo-s.jpg", full: "images/activities/bharna-khulyo.jpg", w: 600, h: 900, caption: "Admission open in Butwal and Janakinagar", group: "Admissions" },
-  { src: "images/activities/job-oriented-courses-s.jpg", full: "images/activities/job-oriented-courses.jpg", w: 636, h: 900, caption: "Job oriented courses", group: "Classes" },
   { src: "images/activities/english-see-s.jpg", full: "images/activities/english-see.jpg", w: 900, h: 600, caption: "English language class for SEE students", group: "Classes" },
   { src: "images/activities/ctevt-admission-s.jpg", full: "images/activities/ctevt-admission.jpg", w: 600, h: 900, caption: "CTEVT admission information session 2083", group: "Admissions" },
   { src: "images/activities/acc-founder-s.jpg", full: "images/activities/acc-founder.jpg", w: 600, h: 900, caption: "Founder Krishna Bahadur Pun", group: "Institute" },
@@ -79,10 +76,7 @@ const GALLERY = [
   { src: "images/activities/acc-institute-logo-s.jpg", full: "images/activities/acc-institute-logo.jpg", w: 900, h: 505, caption: "ACC Institute", group: "Institute" },
   { src: "images/activities/office-contacts-s.jpg", full: "images/activities/office-contacts.jpg", w: 900, h: 101, caption: "Head office and branch office contacts", group: "Institute" },
   { video: "videos/japanese-n5.mp4", src: "images/activities/japanese-n5-poster.jpg", w: 1280, h: 720, caption: "Japanese N5 online class video", group: "Videos" },
-  { src: "images/activities/certificate-1-s.jpg", full: "images/activities/certificate-1.jpg", w: 640, h: 640, caption: "Student receiving a computer course certificate", group: "Certificates" },
-  { src: "images/activities/certificate-2-s.jpg", full: "images/activities/certificate-2.jpg", w: 480, h: 640, caption: "Computer course certificate handover", group: "Certificates" },
   { src: "images/activities/certificate-3-s.jpg", full: "images/activities/certificate-3.jpg", w: 640, h: 640, caption: "Certificate day at ACC Education", group: "Certificates" },
-  { src: "images/activities/certificate-4-s.jpg", full: "images/activities/certificate-4.jpg", w: 640, h: 640, caption: "Computer course completed, Grade A", group: "Certificates" },
   { src: "images/activities/certificate-5-s.jpg", full: "images/activities/certificate-5.jpg", w: 640, h: 640, caption: "Student with certificate and founder", group: "Certificates" },
   { src: "images/activities/dream-japan-s.jpg", full: "images/activities/dream-japan.jpg", w: 427, h: 640, caption: "Dream Japan: study pathway and language classes", group: "Japanese" },
   { src: "images/activities/japanese-class-s.jpg", full: "images/activities/japanese-class.jpg", w: 452, h: 640, caption: "Japanese Language Classes", group: "Japanese" },
@@ -90,8 +84,7 @@ const GALLERY = [
   { src: "images/activities/english-class-s.jpg", full: "images/activities/english-class.jpg", w: 485, h: 640, caption: "English Language Class", group: "English & Tests" },
   { src: "images/activities/ielts-pte-s.jpg", full: "images/activities/ielts-pte.jpg", w: 485, h: 640, caption: "IELTS and PTE Classes", group: "English & Tests" },
   { src: "images/activities/study-uk-poster-s.jpg", full: "images/activities/study-uk-poster.jpg", w: 427, h: 640, caption: "Study in the UK", group: "Study Abroad" },
-  { src: "images/activities/study-malta-poster-s.jpg", full: "images/activities/study-malta-poster.jpg", w: 512, h: 640, caption: "Study in Malta", group: "Study Abroad" },
-  { src: "images/activities/career-upgrade-s.jpg", full: "images/activities/career-upgrade.jpg", w: 640, h: 640, caption: "Computer, language, IELTS/PTE, tuition and skill training", group: "Institute" }
+  { src: "images/activities/study-malta-poster-s.jpg", full: "images/activities/study-malta-poster.jpg", w: 512, h: 640, caption: "Study in Malta", group: "Study Abroad" }
 ];
 
 const PHONE_WA = "9779857071726"; // founder mobile with Nepal country code
