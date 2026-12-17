@@ -67,7 +67,6 @@ const GALLERY = [
   { src: "images/activities/want-to-study-japan-s.jpg", full: "images/activities/want-to-study-japan.jpg", w: 720, h: 900, caption: "Want to study in Japan? Requirements", group: "Study Abroad" },
   { src: "images/activities/study-in-abroad-s.jpg", full: "images/activities/study-in-abroad.jpg", w: 900, h: 900, caption: "Study abroad: UK, Japan, Korea and Europe", group: "Study Abroad" },
   { src: "images/activities/english-see-s.jpg", full: "images/activities/english-see.jpg", w: 900, h: 600, caption: "English language class for SEE students", group: "Classes" },
-  { src: "images/activities/ctevt-admission-s.jpg", full: "images/activities/ctevt-admission.jpg", w: 600, h: 900, caption: "CTEVT admission information session 2083", group: "Admissions" },
   { src: "images/activities/acc-founder-s.jpg", full: "images/activities/acc-founder.jpg", w: 600, h: 900, caption: "Founder Krishna Bahadur Pun", group: "Institute" },
   { src: "images/activities/nepal-japan-s.jpg", full: "images/activities/nepal-japan.jpg", w: 900, h: 900, caption: "Nepal and Japan friendship", group: "Institute" },
   { src: "images/activities/buddha-jayanti-s.jpg", full: "images/activities/buddha-jayanti.jpg", w: 720, h: 900, caption: "Happy Buddha Jayanti", group: "Greetings" },
