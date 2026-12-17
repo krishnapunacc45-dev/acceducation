@@ -61,6 +61,23 @@ const COURSES = {
    For a video, add  video: "videos/name.mp4"  and use "src" for its cover picture.
 ------------------------------------------------------------------- */
 const GALLERY = [
+  { src: "images/activities/study-new-zealand-2-s.jpg", full: "images/activities/study-new-zealand-2.jpg", w: 720, h: 900, caption: "Study in New Zealand: course selection, admission, SOP and visa", group: "Study Abroad" },
+  { src: "images/activities/why-malta-s.jpg", full: "images/activities/why-malta.jpg", w: 862, h: 900, caption: "Why Malta? Study in Malta", group: "Study Abroad" },
+  { src: "images/activities/study-malta-2-s.jpg", full: "images/activities/study-malta-2.jpg", w: 720, h: 900, caption: "Study in Malta: European education", group: "Study Abroad" },
+  { src: "images/activities/study-japan-support-s.jpg", full: "images/activities/study-japan-support.jpg", w: 900, h: 600, caption: "Study in Japan: language, JFT/JLPT, SSW and visa support", group: "Study Abroad" },
+  { src: "images/activities/study-japan-banner-s.jpg", full: "images/activities/study-japan-banner.jpg", w: 720, h: 900, caption: "Study in Japan: language classes and visas", group: "Study Abroad" },
+  { src: "images/activities/japan-study-or-work-s.jpg", full: "images/activities/japan-study-or-work.jpg", w: 600, h: 900, caption: "Study or work in Japan", group: "Study Abroad" },
+  { src: "images/activities/student-visa-april-2027-s.jpg", full: "images/activities/student-visa-april-2027.jpg", w: 600, h: 900, caption: "Student visa April 2027: COE, visa, NOC, N5/N4", group: "Study Abroad" },
+  { src: "images/activities/korean-morning-batch-s.jpg", full: "images/activities/korean-morning-batch.jpg", w: 675, h: 900, caption: "Korean language class: new morning batch 6 to 7 AM", group: "Classes" },
+  { src: "images/activities/japanese-korean-sunday-s.jpg", full: "images/activities/japanese-korean-sunday.jpg", w: 720, h: 900, caption: "Japanese and Korean classes: new batch every Sunday", group: "Classes" },
+  { src: "images/activities/jft-online-s.jpg", full: "images/activities/jft-online.jpg", w: 600, h: 900, caption: "Online JFT preparation class", group: "Classes" },
+  { src: "images/activities/japanese-skill-test-book-s.jpg", full: "images/activities/japanese-skill-test-book.jpg", w: 600, h: 900, caption: "Japanese skill test book available at ACC Education", group: "Classes" },
+  { src: "images/activities/japanese-class-jlpt-s.jpg", full: "images/activities/japanese-class-jlpt.jpg", w: 600, h: 900, caption: "Japanese language class: JLPT N5, N4, N3", group: "Classes" },
+  { src: "images/activities/japanese-class-jlpt-2-s.jpg", full: "images/activities/japanese-class-jlpt-2.jpg", w: 900, h: 900, caption: "Japanese language class: JLPT preparation", group: "Classes" },
+  { src: "images/activities/japanese-class-n3-s.jpg", full: "images/activities/japanese-class-n3.jpg", w: 648, h: 900, caption: "Japanese language class: N5 to N3", group: "Classes" },
+  { src: "images/activities/japanese-morning-class-s.jpg", full: "images/activities/japanese-morning-class.jpg", w: 600, h: 900, caption: "Japanese new class from 9 AM", group: "Classes" },
+  { video: "videos/acc-reel-japan-visa.mp4", src: "images/activities/acc-reel-japan-visa-poster.jpg", w: 720, h: 1280, caption: "ACC Education reel: Japan student visa", group: "Videos" },
+  { video: "videos/acc-reel-myth-fact.mp4", src: "images/activities/acc-reel-myth-fact-poster.jpg", w: 720, h: 1280, caption: "ACC Education reel: myth vs fact", group: "Videos" },
   { src: "images/activities/admission-open-s.jpg", full: "images/activities/admission-open.jpg", w: 899, h: 762, caption: "Admission open: computer, language, IELTS, PTE and +2 classes", group: "Admissions" },
   { src: "images/activities/our-services-s.jpg", full: "images/activities/our-services.jpg", w: 720, h: 900, caption: "Our study abroad services", group: "Study Abroad" },
   { src: "images/activities/upcoming-intake-s.jpg", full: "images/activities/upcoming-intake.jpg", w: 720, h: 900, caption: "Upcoming intakes: UK, Japan, Canada, Malta and New Zealand", group: "Study Abroad" },
