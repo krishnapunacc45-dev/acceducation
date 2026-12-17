@@ -71,7 +71,6 @@ const GALLERY = [
   { src: "images/activities/korean-morning-batch-s.jpg", full: "images/activities/korean-morning-batch.jpg", w: 675, h: 900, caption: "Korean language class: new morning batch 6 to 7 AM", group: "Classes" },
   { src: "images/activities/japanese-korean-sunday-s.jpg", full: "images/activities/japanese-korean-sunday.jpg", w: 720, h: 900, caption: "Japanese and Korean classes: new batch every Sunday", group: "Classes" },
   { src: "images/activities/jft-online-s.jpg", full: "images/activities/jft-online.jpg", w: 600, h: 900, caption: "Online JFT preparation class", group: "Classes" },
-  { src: "images/activities/japanese-skill-test-book-s.jpg", full: "images/activities/japanese-skill-test-book.jpg", w: 600, h: 900, caption: "Japanese skill test book available at ACC Education", group: "Classes" },
   { src: "images/activities/japanese-class-jlpt-s.jpg", full: "images/activities/japanese-class-jlpt.jpg", w: 600, h: 900, caption: "Japanese language class: JLPT N5, N4, N3", group: "Classes" },
   { src: "images/activities/japanese-class-jlpt-2-s.jpg", full: "images/activities/japanese-class-jlpt-2.jpg", w: 900, h: 900, caption: "Japanese language class: JLPT preparation", group: "Classes" },
   { src: "images/activities/japanese-class-n3-s.jpg", full: "images/activities/japanese-class-n3.jpg", w: 648, h: 900, caption: "Japanese language class: N5 to N3", group: "Classes" },
