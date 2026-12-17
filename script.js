@@ -4,20 +4,6 @@
    COURSES: edit this list to change the classes shown on the website.
 ------------------------------------------------------------------- */
 const COURSES = {
-  "Computer": {
-    note: "Computer classes include hands-on practice, expert trainers and a certificate on completion.",
-    items: [
-      { name: "Basic Computer and Office Package", text: "Computer fundamentals, Typeshala typing practice, MS Word, Excel, PowerPoint, email and internet.", tag: "Beginner friendly" },
-      { name: "Accounting Package", text: "Computerized accounting with Tally ERP 9: vouchers, ledgers, billing and reports.", tag: "Tally" },
-      { name: "Photoshop and Illustrator", text: "Design logos, posters and social media graphics with Photoshop and Illustrator.", tag: "Graphic design" },
-      { name: "Video Editing", text: "Cut, add titles and sound, and export videos and reels for social media.", tag: "Creative" },
-      { name: "Digital Marketing", text: "Promote a business online and build skills for social media marketing.", tag: "Career skill" },
-      { name: "Web Design", text: "Build web pages with HTML, CSS and JavaScript.", tag: "HTML / CSS / JS" },
-      { name: "Programming and Database", text: "Learn programming basics and how databases store and manage data.", tag: "Technical" },
-      { name: "Basic AI", text: "Learn AI from the basics: use AI tools and ChatGPT for study, writing and daily work.", tag: "New skill" },
-      { name: "Advanced AI", text: "Go deeper: better prompts, AI for content and business, and work automation.", tag: "New skill" }
-    ]
-  },
   "Japanese": {
     note: "Start from N5 and move up, or join the class for the exam you are preparing for. Speak, learn, listen and write in every class.",
     items: [
@@ -41,13 +27,6 @@ const COURSES = {
       { name: "English Language", text: "Speaking, listening, reading, writing, grammar and personality development.", tag: "Language" },
       { name: "IELTS", text: "Focused preparation with expert trainers for your target band.", tag: "Test prep" },
       { name: "PTE", text: "Focused practice for the PTE exam format to help you prove your English.", tag: "Test prep" }
-    ]
-  },
-  "Tuition": {
-    note: "Ask us about subjects, timing and fees for tuition classes.",
-    items: [
-      { name: "+2 Tuition Classes", text: "Tuition support for +2 students.", tag: "+2" },
-      { name: "Bachelor Tuition Classes", text: "Tuition support for bachelor level students.", tag: "Bachelor" }
     ]
   }
 };
@@ -90,9 +69,7 @@ const GALLERY = [
   { src: "images/activities/study-in-abroad-s.jpg", full: "images/activities/study-in-abroad.jpg", w: 900, h: 900, caption: "Study abroad: UK, Japan, Korea and Europe", group: "Study Abroad" },
   { src: "images/activities/bharna-khulyo-s.jpg", full: "images/activities/bharna-khulyo.jpg", w: 600, h: 900, caption: "Admission open in Butwal and Janakinagar", group: "Admissions" },
   { src: "images/activities/job-oriented-courses-s.jpg", full: "images/activities/job-oriented-courses.jpg", w: 636, h: 900, caption: "Job oriented courses", group: "Classes" },
-  { src: "images/activities/computer-class-s.jpg", full: "images/activities/computer-class.jpg", w: 900, h: 600, caption: "Computer and language classes", group: "Classes" },
   { src: "images/activities/english-see-s.jpg", full: "images/activities/english-see.jpg", w: 900, h: 600, caption: "English language class for SEE students", group: "Classes" },
-  { src: "images/activities/class-11-crash-s.jpg", full: "images/activities/class-11-crash.jpg", w: 675, h: 900, caption: "Class 11 crash tuition: Math and Chemistry", group: "Classes" },
   { src: "images/activities/ctevt-admission-s.jpg", full: "images/activities/ctevt-admission.jpg", w: 600, h: 900, caption: "CTEVT admission information session 2083", group: "Admissions" },
   { src: "images/activities/acc-founder-s.jpg", full: "images/activities/acc-founder.jpg", w: 600, h: 900, caption: "Founder Krishna Bahadur Pun", group: "Institute" },
   { src: "images/activities/nepal-japan-s.jpg", full: "images/activities/nepal-japan.jpg", w: 900, h: 900, caption: "Nepal and Japan friendship", group: "Institute" },
@@ -101,16 +78,12 @@ const GALLERY = [
   { src: "images/activities/acc-education-logo-s.jpg", full: "images/activities/acc-education-logo.jpg", w: 900, h: 421, caption: "A.C.C. Education", group: "Institute" },
   { src: "images/activities/acc-institute-logo-s.jpg", full: "images/activities/acc-institute-logo.jpg", w: 900, h: 505, caption: "ACC Institute", group: "Institute" },
   { src: "images/activities/office-contacts-s.jpg", full: "images/activities/office-contacts.jpg", w: 900, h: 101, caption: "Head office and branch office contacts", group: "Institute" },
-  { video: "videos/plus2-tuition.mp4", src: "images/activities/plus2-tuition-poster.jpg", w: 720, h: 1280, caption: "+2 tuition class video: Management and Science", group: "Videos" },
   { video: "videos/japanese-n5.mp4", src: "images/activities/japanese-n5-poster.jpg", w: 1280, h: 720, caption: "Japanese N5 online class video", group: "Videos" },
   { src: "images/activities/certificate-1-s.jpg", full: "images/activities/certificate-1.jpg", w: 640, h: 640, caption: "Student receiving a computer course certificate", group: "Certificates" },
   { src: "images/activities/certificate-2-s.jpg", full: "images/activities/certificate-2.jpg", w: 480, h: 640, caption: "Computer course certificate handover", group: "Certificates" },
   { src: "images/activities/certificate-3-s.jpg", full: "images/activities/certificate-3.jpg", w: 640, h: 640, caption: "Certificate day at ACC Education", group: "Certificates" },
   { src: "images/activities/certificate-4-s.jpg", full: "images/activities/certificate-4.jpg", w: 640, h: 640, caption: "Computer course completed, Grade A", group: "Certificates" },
   { src: "images/activities/certificate-5-s.jpg", full: "images/activities/certificate-5.jpg", w: 640, h: 640, caption: "Student with certificate and founder", group: "Certificates" },
-  { src: "images/activities/computer-course-s.jpg", full: "images/activities/computer-course.jpg", w: 485, h: 640, caption: "Computer Course: Office, Tally, design, web and AI", group: "Computer" },
-  { src: "images/activities/basic-ai-class-s.jpg", full: "images/activities/basic-ai-class.jpg", w: 512, h: 640, caption: "Basic AI Class admissions open", group: "Computer" },
-  { src: "images/activities/basic-computer-s.jpg", full: "images/activities/basic-computer.jpg", w: 640, h: 427, caption: "Basic Computer Classes", group: "Computer" },
   { src: "images/activities/dream-japan-s.jpg", full: "images/activities/dream-japan.jpg", w: 427, h: 640, caption: "Dream Japan: study pathway and language classes", group: "Japanese" },
   { src: "images/activities/japanese-class-s.jpg", full: "images/activities/japanese-class.jpg", w: 452, h: 640, caption: "Japanese Language Classes", group: "Japanese" },
   { src: "images/activities/korean-class-s.jpg", full: "images/activities/korean-class.jpg", w: 640, h: 640, caption: "Korean Language Class: EPS-TOPIK", group: "Korean" },
