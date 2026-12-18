@@ -44,7 +44,6 @@ const GALLERY = [
   { src: "images/activities/why-malta-s.jpg", full: "images/activities/why-malta.jpg", w: 862, h: 900, caption: "Why Malta? Study in Malta", group: "Study Abroad" },
   { src: "images/activities/study-malta-2-s.jpg", full: "images/activities/study-malta-2.jpg", w: 720, h: 900, caption: "Study in Malta: European education", group: "Study Abroad" },
   { src: "images/activities/study-japan-support-s.jpg", full: "images/activities/study-japan-support.jpg", w: 900, h: 600, caption: "Study in Japan: language, JFT/JLPT, SSW and visa support", group: "Study Abroad" },
-  { src: "images/activities/study-japan-banner-s.jpg", full: "images/activities/study-japan-banner.jpg", w: 720, h: 900, caption: "Study in Japan: language classes and visas", group: "Study Abroad" },
   { src: "images/activities/japan-study-or-work-s.jpg", full: "images/activities/japan-study-or-work.jpg", w: 600, h: 900, caption: "Study or work in Japan", group: "Study Abroad" },
   { src: "images/activities/student-visa-april-2027-s.jpg", full: "images/activities/student-visa-april-2027.jpg", w: 600, h: 900, caption: "Student visa April 2027: COE, visa, NOC, N5/N4", group: "Study Abroad" },
   { src: "images/activities/korean-morning-batch-s.jpg", full: "images/activities/korean-morning-batch.jpg", w: 675, h: 900, caption: "Korean language class: new morning batch 6 to 7 AM", group: "Classes" },
